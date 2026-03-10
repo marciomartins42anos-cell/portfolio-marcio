@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>portifolio</title>
+   <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+
+   <div class="particulas"></div>
+
+   <nav class="navegacao">
+
+      <ul class="menu">
+
+         <li>
+            <a href="#inicio" class="menu-link">inicio</a>
+         </li>
+
+         <li>
+            <a href="#sobre" class="menu-link">sobre</a>
+         </li>
+
+         <li>
+            <a href="#projetos" class="menu-link">projetos</a>
+         </li>
+
+         <li>
+            <a class="menu-link" href="#contato">contato</a>
+         </li>
+
+      </ul>
+
+   </nav>
+
+   <main id="inicio" class="cabecalho">
+
+      <img src="./img/20221019_102000.jpg" alt="foto do Marcio Martins" class="foto-perfil">
+      <h1>
+         Marcio Martins
+      </h1>
+
+      <p class="cabecalho-sub-titulo">
+         desemvolvedor web, apaixonado por tecnologia e inovação, sempre buscando aprender e crescer
+         profissionalmente. Tenho experiência em desenvolvimento front-end e back-end, com habilidades em HTML, CSS,
+         JavaScript, React, Node.js e outras tecnologias relacionadas. Estou sempre aberto a novos desafios e
+         oportunidades para expandir meu conhecimento e contribuir para projetos interessantes.
+      </p>
+
+
+   </main>
+
+   <section id="sobre" class="sobre">
+      <h2 class="sobre-titulo">sobre mim</h2>
+      <div class="sobre-caixa">
+         <p class="sobre-paragrafo">
+            ola sou Marcio Martins, tenho 43 anos e sou um desenvolvedor web apaixonado por tecnologia e inovação. Desde
+            jovem, sempre tive interesse em computadores e programação, o que me levou a seguir uma carreira na área de
+            desenvolvimento web. Tenho experiência em diversas tecnologias, incluindo HTML, CSS, JavaScript, React e
+            Node.js. Estou sempre buscando aprender novas habilidades e me manter atualizado com as últimas tendências
+            do setor. Sou dedicado, criativo e estou sempre disposto a enfrentar novos desafios para crescer
+            profissionalmente.
+         </p>
+      </div>
+   </section>
+
+   <section id="projeto" class="projeto">
+      <h2 class="projeto-titulo">meus projetos</h2>
+      <div class="projeto-caixa">
+
+         <div class="projeto-cards">
+            <img src="./img/projeto1.jpg" alt="Projeto 1" class="projeto-imagem">
+            <h3 class=info-projeto">loja de carros</h3>
+            <p class="parafrafo-projeto">loja virtual moderna com animacoes responsivas</p>
+         </div>
+
+         <div class="projeto-cards">
+            <img src="./img/projeto2.jpg" alt="Projeto 2" class="projeto-imagem">
+            <h3 class=info-projeto">pagina de viagens</h3>
+            <p class="parafrafo-projeto">uma pagina interativo com roteiros de viagens</p>
+         </div>
+
+         <div class="projeto-cards">
+            <img src="./img/projeto3.jpg" alt="Projeto 3" class="projeto-imagem">
+            <h3 class=info-projeto">Pagina-Microsoft</h3>
+            <p class="parafrafo-projeto">Pagina da microsoft criada para demonstrar habilidades em desenvolvimento web
+            </p>
+         </div>
+
+      </div>
+   </section>
+
+   <section id="contato" class="contato">
+
+      <h2 class="contato-titulo">Entre em contato</h2>
+
+
+      <form class="formulario-contato" id="formulario" onsubmit="enviarWhats(event)">
+
+         <div class="grupo-form">
+            <input placeholder="Nome" class="campo-form" id="nome">
+         </div>
+
+         <div class="grupo-form">
+            <input placeholder="texto" class="campo-form">
+            <textarea class="text-form" placeholder="Digite sua mensagem aqui" rows="6" id="mensagem"></textarea>
+         </div>
+
+         <button type="submit" class="botao-form">Enviar whatsapp</button>
+
+      </form>
+
+   </section>
+
+   <script>
+
+      function enviarWhats(event) {
+         event.preventDefault();
+         const nome = document.getElementById('nome');
+         const mensagem = document.getElementById('mensagem');
+         const telefone = '5554996926678'
+
+         const testo = `Olá me chamo ${nome}, ${mensagem}`;
+         const msgFormatada = encodeURIComponent(testo);
+
+         const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+
+         window.open(url, '_blank');
+
+      }
+
+
+      const nome = document.getElementById('nome');
+      const mensagem = document.getElementById('mensagem');
+      const telefone = '5554996926678'
+
+      const testo = `Olá me chamo ${nome}, ${mensagem}`;
+      const msgFormatada = encodeURIComponent(testo);
+
+      const url = `https://wa.me/${telefone}?text=${msgFormatada}`;
+
+      window.open(url, '_blank');
+
+   </script>
+
+</body>
+
+</html>
